@@ -1,7 +1,7 @@
 {
-  "name": "lift-and-shift-ui-components",
+  "name": "claw-ui",
   "version": "1.0.0",
-  "description": "A clean, maintainable, reusable React component library for Lift & Shift UI",
+  "description": "A clean, maintainable, reusable React component library",
   "type": "module",
   "main": "dist/index.js",
   "exports": {
@@ -41,8 +41,7 @@
     "react",
     "components",
     "ui",
-    "design-system",
-    "lift-and-shift"
+    "design-system"
   ],
   "author": "",
   "license": "MIT"

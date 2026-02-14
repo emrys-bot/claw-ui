@@ -1,18 +1,18 @@
-# Lift & Shift UI Component Library
+# Claw UI Component Library
 
-A clean, maintainable, reusable React component library for workout tracking and fitness applications.
+A clean, maintainable, reusable React component library.
 
 ## Installation
 
 ```bash
-npm install lift-and-shift-ui
+npm install claw-ui
 ```
 
 ## Quick Start
 
 ```jsx
-import { Button, Input, Modal, SelectList } from 'lift-and-shift-ui';
-import 'lift-and-shift-ui/styles.css';
+import { Button, Input, Modal, SelectList } from 'claw-ui';
+import 'claw-ui/styles.css';
 
 function App() {
   const [showModal, setShowModal] = useState(false);
